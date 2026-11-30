@@ -53,7 +53,6 @@ podman run -e RHDH_URL=https://your-rhdh-instance.example.com -e LOOPS=10 load-g
 | Environment variable | Description |
 | -------------------- | ----------- |
 | `RHDH_URL` | Base URL of the RHDH instance |
-| `CACHE_MODE` | `cold`, `warm`, or `both` (default `both`) |
 | `LOOPS` | Measured iterations (default `1`). Warm also runs 1 prime pass |
 | `NETWORK_THROTTLING` | `none` (default), `fast`, `medium`, `slow` |
 | `PLAYWRIGHT_TEST_TIMEOUT` | Overall test timeout (ms); use a high value for warm LOOPS=20 |
