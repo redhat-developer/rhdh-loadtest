@@ -1,6 +1,6 @@
 dependencies:
 - name: chart
   repository: oci://quay.io/rhdh
-  version: 2.1-194-CI
-digest: sha256:a2ef9efdbc73514221b79ee3add4e1f9c98204830d0c723ca58400f6a8147b7f
-generated: "2026-11-05T11:16:02.343003874+01:00"
+  version: 2.1-226-CI
+digest: sha256:1e279424032e0897bd192f4cd47aeb83c469b3c3464e0564aa7e7d24b06aec75
+generated: "2026-11-30T21:33:48.400758987+01:00"
