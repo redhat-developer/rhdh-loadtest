@@ -1,5 +1,5 @@
 apiVersion: v2
-name: rhdh-loadtest-21-rc1-http2
+name: rhdh-loadtest-210-http2
 version: 0.0.0
 dependencies:
   - name: chart
