@@ -1,0 +1,16 @@
+{
+  "loops": 20,
+  "networkThrottling": "medium",
+  "prefix": "",
+  "suffix": "",
+  "urls": [
+    {
+      "name": "2.1.0-http1",
+      "url": "https://rhdh-loadtest-210-developer-hub-rhdh-loadtest-210.apps.rosa.oh9u9-w7ax4-az4.t9mj.p3.openshiftapps.com"
+    },
+    {
+      "name": "2.1.0-http2",
+      "url": "https://rhdh-loadtest-210-http2-developer-hub-rhdh-loadtest-210-http2.apps.rosa.oh9u9-w7ax4-az4.t9mj.p3.openshiftapps.com"
+    }
+  ]
+}

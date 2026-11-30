@@ -5,8 +5,12 @@
   "suffix": "",
   "urls": [
     {
-      "name": "next-9b6a1ebd-http2",
-      "url": "https://rhdh-loadtest-next-http2-developer-hub-rhdh-loadtest-next-http2.apps.rosa.akmt3-da6ve-rav.36d8.p3.openshiftapps.com"
+      "name": "next-http1",
+      "url": "https://rhdh-loadtest-next-developer-hub-rhdh-loadtest-next.apps.rosa.oh9u9-w7ax4-az4.t9mj.p3.openshiftapps.com"
+    },
+    {
+      "name": "next-http2",
+      "url": "https://rhdh-loadtest-next-http2-developer-hub-rhdh-loadtest-next-http2.apps.rosa.oh9u9-w7ax4-az4.t9mj.p3.openshiftapps.com"
     }
   ]
 }
