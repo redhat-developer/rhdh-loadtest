@@ -1,5 +1,5 @@
-CHART_NAME = rhdh-loadtest-21-rc1
-NAMESPACE = rhdh-loadtest-21-rc1
+CHART_NAME = rhdh-loadtest-210
+NAMESPACE = rhdh-loadtest-210
 
 # Optional: CLUSTER_ROUTER_BASE=$(oc get ingresses.config.openshift.io cluster -o jsonpath='{.spec.domain}')
 install:
